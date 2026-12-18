@@ -1,5 +1,5 @@
 # Project Overview
-This repoistory contains the following three folders:
+This repository contains the following three folders:
 1. `baselines`: includes the code for the `XGBoost` and `RNADegformer` baseline models
 2. `notebooks:`: contains all the source code for preprocessing data, implementing the continuous model, adding the FSQ bottleneck
 3. `checkpoints`: includes checkpoint files for the models
